@@ -1,4 +1,4 @@
 **Some smenu illustrated examples:**
 
-* [Moving among words](move)
-* [Searching for words](search)
+* [Moving among the words](moving-among-the-words)
+* [Searching for words](searching-for-words)
