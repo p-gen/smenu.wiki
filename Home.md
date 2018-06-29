@@ -1,5 +1,3 @@
-This is a compilation of examples that gives an overview of the features
-of *smenu*.
+This ail of this wiki is illustrate somme of the concepts and featurs of *emenu*.
 
-The examples are accessible from the sidebar and contain a small
-description and an animation to illustrate a specific use case.
+See the sidebar for the links.
