@@ -1,3 +1,5 @@
-This ail of this wiki is illustrate somme of the concepts and featurs of *emenu*.
+The aim of this wiki is to illustrate some of the concepts and features of *smenu*.
+
+Various examples will also be added here.
 
 See the sidebar for the links.

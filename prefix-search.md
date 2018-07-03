@@ -1,4 +1,4 @@
-In **navigation mode**, the key **`^**` and **`=`** change to the **prefix
+In **navigation mode**, the key **`^`** and **`=`** change to the **prefix
 search mode**.
 
 ![](images/ex-prefix-search-sub.gif)

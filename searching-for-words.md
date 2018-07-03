@@ -38,7 +38,7 @@ Pressing **`n`** moves the cursor to the next matching word:
 
 ![](images/ex-search4.png)
 
-Pressing **`Esc`** cleans the search buffer:
+Pressing **`Esc`** cleans the search buffer and returns to navivation mode:
 
 ![](images/ex-search5.png)
 
