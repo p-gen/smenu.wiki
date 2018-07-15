@@ -21,4 +21,10 @@ Pinning examples (**`-P`**):
 
 Note the order of the words in the result.
 
+The next animation shows how to use the **`T`** and **`U`** keys to
+tag/untag all the words matching a pattern (here the fuzzy pattern
+**`ah`**).
+
+![](images/ex-search-tag1-sub.gif)
+
 To restart the animations, refresh the page.
