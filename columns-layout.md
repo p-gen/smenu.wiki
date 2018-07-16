@@ -1,4 +1,4 @@
-## Columns presentation
+## Columns layout
 
 The **`-c`** display the words on a line in column.
 The end-of-line characters, if any, are honored.

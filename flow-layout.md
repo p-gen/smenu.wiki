@@ -1,4 +1,4 @@
-## Tabulate presentation
+## Table layout
 
 By default, words from standard input or from a file are displayed one
 after the other by filling each line of the terminal up to the end of

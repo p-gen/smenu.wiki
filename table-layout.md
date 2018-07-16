@@ -1,4 +1,4 @@
-## Tabulate presentation
+## Table layout
 
 The **`-t`** option aligns the words on a grid. The end-of-line characters, if any, are ignored.
 
