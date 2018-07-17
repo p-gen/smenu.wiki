@@ -1,4 +1,4 @@
-## Search examples
+## Search methods
 
 Three different search methods are available:
 
@@ -6,23 +6,28 @@ Three different search methods are available:
 2. By [substring](substring-search) (keys **`"`** or **`'`**)
 3. By using a (so called) [fuzzy](fuzzy-search) method (keys **`*`** or **`~`**)
 
+The **`/`** key is assigned to the fuzzy search method by default.
+
 When searching The following special keys are available:
 
-* **`ESC`**/**`Enter`**
-  returns to navigation mode.
-* **`n`**/**`N`**
-  goes to the next and previous matching word.
-* **`/`** is assigned to the fuzzy search method by default.
+* The **`Esc`**/**`Enter`** keys return to navigation mode. **`Esc`**
+  also aborts the search and clears the pattern.
+* The **`Home`**/**`End`** keys restrict the search to words 
+  [starting or ending](words-starting-or-ending-with-pattern)
+  with the pattern.
 
 After pressing one of the search keys, the appearance of the cursor changes.
 Note that in these screenshots, the default colors and attributes are
 the default ones.
 
+After pressing **`Enter`**, the **`n`** and **`N`** keys move the
+cursor to the next (previous) matching word.
+
 By example, if we have the following window on the terminal:
 
 ![](images/ex-search0.png)
 
-pressing **`/`** displays something like the following image:
+Pressing **`/`** displays something like the following image:
 
 ![](images/ex-search1.png)
 
