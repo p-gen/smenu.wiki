@@ -1,5 +1,3 @@
-## Lines layout
-
 The **`-l`** display the lines as is. The end-of-line characters, if any, are honored.
 
     smenu -l

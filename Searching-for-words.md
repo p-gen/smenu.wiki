@@ -2,9 +2,9 @@
 
 Three different search methods are available:
 
-1. By [prefix](prefix-search) (keys **`^`** or **`=`**)
-2. By [substring](substring-search) (keys **`"`** or **`'`**)
-3. By using a (so called) [fuzzy](fuzzy-search) method (keys **`*`** or **`~`**)
+1. By [prefix](Prefix-search) (keys **`^`** or **`=`**)
+2. By [substring](Substring-search) (keys **`"`** or **`'`**)
+3. By using a (so called) [fuzzy](Fuzzy-search) method (keys **`*`** or **`~`**)
 
 The **`/`** key is assigned to the fuzzy search method by default.
 
@@ -13,7 +13,7 @@ When searching The following special keys are available:
 * The **`Esc`**/**`Enter`** keys return to navigation mode. **`Esc`**
   also aborts the search and clears the pattern.
 * The **`Home`**/**`End`** keys restrict the search to words 
-  [starting or ending](words-starting-or-ending-with-pattern)
+  [starting or ending](Words-starting-or-ending-with-pattern)
   with the pattern.
 
 After pressing one of the search keys, the appearance of the cursor changes.

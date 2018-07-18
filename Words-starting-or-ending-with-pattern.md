@@ -1,5 +1,3 @@
-## Words starting or ending with a pattern.
-
 Example showing how to restrict a substring search to words **starting**
 with the pattern by using the **`Home`** key:
 
@@ -9,5 +7,8 @@ Example showing how to restrict a substring search to words **ending**
 with the pattern by using the **`End`** key:
 
 ![](images/ex-search-last1-sub.gif)
+
+This also works with the other search methods but it is less
+demonstrative.
 
 To restart the animations, refresh the page.
