@@ -11,4 +11,5 @@ with the pattern by using the **`End`** key:
 This also works with the other search methods but it is less
 demonstrative.
 
-To restart the animations, refresh the page.
+To restart the animations, refresh the page
+(shift refresh on Netscape based browsers).

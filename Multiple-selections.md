@@ -27,4 +27,5 @@ tag/untag all the words matching a pattern (here the fuzzy pattern
 
 ![](images/ex-search-tag1-sub.gif)
 
-To restart the animations, refresh the page.
+To restart the animations, refresh the page
+(shift refresh on Netscape based browsers).
