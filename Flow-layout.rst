@@ -4,9 +4,6 @@ the input or the display window. All formatting is ignored.
 
 Here the entry consists of lines each containing a single word:
 
-
----8<---
-
 ::
 
     ...
@@ -14,8 +11,6 @@ Here the entry consists of lines each containing a single word:
     ...
     reynolds
     ...
-
----8<---
 
 .. figure:: images/ex-flow-pres1.png
    :alt: smenu -s kenny -n 24
