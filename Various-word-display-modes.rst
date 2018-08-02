@@ -1,5 +1,4 @@
-Different layouts are possible
-------------------------------
+Different layouts are possible:
 
 * `As is <Flow-layout>`_. This is the default.
 * As a `table <Table-layout>`_, using the ``-t`` option.
