@@ -4,16 +4,20 @@ the input or the display window. All formatting is ignored.
 
 Here the entry consists of lines each containing a single word:
 
-----
+
+---8<---
+
+::
 
     ...
     meier
     ...
-    mischa
+    reynolds
     ...
 
-----
+---8<---
 
-    smenu -s kenny -n 24
+.. figure:: images/ex-flow-pres1.png
+   :alt: smenu -s kenny -n 24
 
-![](images/ex-flow-pres1.png)
+   ``smenu -s kenny -n 24``
