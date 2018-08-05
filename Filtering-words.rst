@@ -4,8 +4,8 @@ not selectable.
 This feature is based on what's called regular expressions, more
 precisely, extended regular expressions.
 
-Columns/Rows can also be made selectablm/non selectable, see
-`here <Filering-columns-and-rows>`_ for some explanations.
+Columns/Rows can also be made selectable/non selectable, see
+`here <Filtering-columns-and-rows>`_ for some explanations.
 
 The involved options are ``-i`` (**include**) and ``-e`` (**exclude**).
 
