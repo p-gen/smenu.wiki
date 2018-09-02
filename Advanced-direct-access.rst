@@ -1,4 +1,9 @@
-Here is an example of advanced direct access usage:
+The ``-D`` option allows to tune the behaviour of the ``-N`` and ``-F`` options.
+
+This page gives sove precisions on how to use it, see the manual for a
+complete description of it.
+
+To start, here is an example of advanced direct access usage:
 
 .. figure:: images/ex-adv-da1.png
    :alt: smenu -c -N t -F -D o:0 f:no n:1 i:1 w:2 s:10
@@ -7,10 +12,10 @@ Here is an example of advanced direct access usage:
 
 Options meanings:
 
-| ``-c`` column mode  
-| ``-N`` auto numbering mode of words containing a `t`  
-| ``-F`` use embeded numbers in words if any  
-| ``-D`` suboption for -N and -F  
+| ``-c`` column mode
+| ``-N`` auto numbering mode of words containing a `t`
+| ``-F`` use embedded numbers in words if any
+| ``-D`` companion option for -N and -F
 |
 
 +----------+--------------------------------------------------------------+
@@ -40,3 +45,8 @@ Options meanings:
  ^
  |
  offset 0 from the start of the input word
+
+Now, here are some uses of the ``l``, ``r``, ``w`` and ``a`` sub-options
+of the ``-D`` option with the ``-N`` option:
+
+.. figure:: images/ex-da-display-win-opt.png
