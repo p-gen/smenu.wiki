@@ -68,7 +68,7 @@
 
 - Example 3
 
-  Now a matricial version.
+  Now a matrix version.
   
   ``$ cat menu3.sh``
 
