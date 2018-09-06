@@ -6,12 +6,12 @@
 
   .. code-block::
 
-    " 1 Menu entry 1"
-    " 2 Menu entry 2"
-    " 3 Menu entry 3"
-    " 4 Menu entry 4"
+    " 1 Item 1"
+    " 2 Item 2"
+    " 3 Item 3"
+    " 4 Item 4"
     -
-    " 0 Menu exit"
+    " 0 Exit"
 
   ``$ cat menu1.sh``
 
@@ -70,6 +70,15 @@
 
   Now a matrix version.
   
+  ``$ cat menu3``
+
+  .. code-block::
+
+    " 1 Item 1" " 2 Item 2"
+    " 3 Item 3" " 4 Item 4"
+    -
+    " 0 Exit"
+
   ``$ cat menu3.sh``
 
   .. code-block:: shell
