@@ -22,8 +22,6 @@ The following figure shows this algorithm in action, each keystroke
 appears in yellow and the dashed lines separate the different screenshots:
 
 .. figure:: images/ex-fuzzy-search0-seq.png
-   p
-
 
 This process does not guarantees the best match but is quick and gives
 good enough results.
