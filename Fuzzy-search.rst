@@ -22,6 +22,8 @@ The following figure shows this algorithm in action, each keystroke
 appears in yellow and the dashed lines separate the different screenshots:
 
 .. figure:: images/ex-fuzzy-search0-seq.png
+   p
+
 
 This process does not guarantees the best match but is quick and gives
 good enough results.
@@ -34,8 +36,15 @@ The same, animated:
 
 .. figure:: images/ex-fuzzy-search1-sub.gif
 
-A small search session:
+Here is another example:
+
+.. figure:: images/ex-fuzzy-search2-sub.gif
+
+Now a small search session:
 
 .. figure:: images/ex-fuzzy-search-sub.gif
 
 More about this method in the man page.
+
+To restart the animations, refresh the page
+(shift refresh on Netscape based browsers).
