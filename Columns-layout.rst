@@ -1,7 +1,7 @@
 The ``-c`` display the words on a line in column.
 The end-of-line characters, if any, are honored.
 
-This examples shows what happens in column mode:
+This example shows what happens in column mode:
 
 .. figure:: images/ex-columns-pres1.png
    :alt: smenu -c

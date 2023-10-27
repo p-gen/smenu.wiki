@@ -7,7 +7,7 @@ This examples shows what happens in line mode:
 
   ``smenu -l``
 
-Now, this is what happens when the lines are tool long to fit in the terminal:
+Now, this is what happens when the lines are too long to fit in the terminal:
 
 .. figure:: images/ex-lines-pres2.png
   :alt: smenu -l

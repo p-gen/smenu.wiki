@@ -1,4 +1,4 @@
-*smenu* offers the possibility to make inly certain words selectable or
+*smenu* offers the possibility to make only certain words selectable or
 not selectable.
 
 This feature is based on what's called regular expressions, more
@@ -32,7 +32,7 @@ Makes only some words non selectable (**exclude** then):
 
 **include** and **exclude** regular expressions can be provides at the
 same time.
-Note the one a word has be excludes it cannot be made selectable again:
+Note that once a word has been excluded, it cannot be made selectable again:
 
 .. figure:: images/ex-in-ex3-sub.gif
    :alt: smenu -t -i a -e "a.*e"
